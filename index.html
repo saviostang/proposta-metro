@@ -792,25 +792,25 @@ html, body { background: #121325 !important; margin: 0 !important; padding: 0 !i
     <div class="num"><b>6</b> Investimento</div>
     <div class="planos">
       <div class="plano rv" data-plano="1" tabindex="0" role="button">
-        <h3>Da solicitação ao mapa</h3><p class="para">Duas assistentes e 250 negociações por mês: solicitação do Sienge, busca de fornecedores, negociação no WhatsApp e mapa de cotação devolvido ao Sienge.</p>
+        <h3>Até o mapa</h3><p class="para">Da solicitação do Sienge ao mapa de cotação: busca de fornecedores, negociação no WhatsApp e mapa devolvido ao Sienge.</p>
         <div class="asst"><i style="background:none;color:var(--txt);width:auto;font:700 12px var(--t);font-style:normal">2 assistentes · números inclusos</i></div>
         <div class="conv">250 negociações/mês<small>3.000 no ano, saldo livre · 2 assistentes</small></div>
         <div class="preco"><b>R$ 3.480</b> <span>/mês</span><br><span>R$ 13,92 por negociação · 2 assistentes e números inclusos</span></div>
       </div>
       <div class="plano rv" data-plano="2" tabindex="0" role="button">
-        <h3>Do mapa à nota fiscal</h3><p class="para">Tudo do plano anterior, com as mesmas 250 negociações por mês, mais a nota fiscal: conferência com o pedido, entrega parcial e lançamento no Sienge, sem limite de notas.</p>
+        <h3>Até a nota fiscal</h3><p class="para">Tudo do plano anterior, mais a nota fiscal: conferência com o pedido, entrega parcial e lançamento no Sienge.</p>
         <div class="asst"><i style="background:none;color:var(--txt);width:auto;font:700 12px var(--t);font-style:normal">2 assistentes · números inclusos</i></div>
         <div class="conv">250 negociações/mês<small>3.000 no ano, saldo livre · 2 assistentes</small></div>
         <div class="preco"><b>R$ 3.880</b> <span>/mês</span><br><span>R$ 15,52 por negociação · 2 assistentes e números inclusos, com nota fiscal</span></div>
       </div>
       <div class="plano rv" data-plano="3" tabindex="0" role="button">
-        <h3>Mais fôlego para as licitações</h3><p class="para">Da solicitação ao mapa, como no primeiro plano, com 500 negociações por mês: espaço para os meses com várias licitações abertas e mais fornecedores da região em cada cotação.</p>
+        <h3>Até o mapa, em dobro</h3><p class="para">O escopo do primeiro plano com o dobro de negociações, para os meses de licitação e mais fornecedores por cotação.</p>
         <div class="asst"><i style="background:none;color:var(--txt);width:auto;font:700 12px var(--t);font-style:normal">2 assistentes · números inclusos</i></div>
         <div class="conv">500 negociações/mês<small>6.000 no ano, saldo livre · 2 assistentes</small></div>
         <div class="preco"><b>R$ 4.990</b> <span>/mês</span><br><span>R$ 9,98 por negociação · 2 assistentes e números inclusos</span></div>
       </div>
       <div class="plano sel rv" data-plano="4" tabindex="0" role="button"><span class="rec">Recomendada</span>
-        <h3>O escopo completo</h3><p class="para">500 negociações por mês com a nota fiscal: conferência com o pedido, entrega parcial e lançamento no Sienge, sem limite de notas. É o escopo que o Marcos pediu, com espaço para os meses de licitação.</p>
+        <h3>Escopo completo</h3><p class="para">Do pedido à nota fiscal, com o dobro de negociações. É o escopo que o Marcos pediu, com folga para as licitações.</p>
         <div class="asst"><i style="background:none;color:var(--txt);width:auto;font:700 12px var(--t);font-style:normal">2 assistentes · números inclusos</i></div>
         <div class="conv">500 negociações/mês<small>6.000 no ano, saldo livre · 2 assistentes</small></div>
         <div class="preco"><b>R$ 5.390</b> <span>/mês</span><br><span>R$ 10,78 por negociação · 2 assistentes e números inclusos, com nota fiscal</span></div>
@@ -830,8 +830,13 @@ html, body { background: #121325 !important; margin: 0 !important; padding: 0 !i
 .pv .homol-preco { display:flex; flex-wrap:wrap; gap:12px 28px; align-items:baseline; margin-top:20px; }
 .pv .homol-preco b { font:700 34px var(--t); color:var(--rosa); }
 .pv .homol-preco span { color:var(--txt); font-size:14px; }
-.pv .planos { grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
-@media (max-width: 1100px) { .pv .planos { grid-template-columns:1fr 1fr; } }
+.pv .planos { grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; width:min(1180px, calc(100vw - 44px)); margin-inline:calc((100% - min(1180px, calc(100vw - 44px))) / 2); }
+.pv .planos .plano { padding:26px 20px 22px; }
+.pv .planos .plano h3 { font-size:18px; line-height:1.25; min-height:46px; }
+.pv .planos .plano .para { font-size:13.5px; line-height:1.5; flex:1; min-height:0; }
+.pv .planos .plano .conv { font-size:22px; white-space:nowrap; }
+.pv .planos .plano .preco b { font-size:26px; }
+@media (max-width: 1100px) { .pv .planos { grid-template-columns:1fr 1fr; width:auto; margin-inline:0; } }
 @media (max-width: 600px) { .pv .planos { grid-template-columns:1fr; } }
 @media (max-width: 760px) { .pv .homol-grid { grid-template-columns:1fr; } .pv .homol h3 { font-size:21px; } .pv .homol { padding:22px; } }
 </style>
